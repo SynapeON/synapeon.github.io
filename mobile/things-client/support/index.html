@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support · Things Client</title><meta name="description" content="Help and contact for the Things Client Android app.">
+<link rel="stylesheet" href="/style.css"></head><body><main>
+<nav><a href="/">SynapeON</a> / <a href="/mobile/">Mobile</a> / <a href="/mobile/things-client/">Things Client</a> / Support</nav>
+<h1>Support</h1><p class="meta">Things Client</p>
+<p>Write to <a href="mailto:support.synapeon@gmail.com">support.synapeon@gmail.com</a> with your question or problem. Please add your phone model and Android version and, if you can, what you did before the problem. Do not send your broker password.</p>
+<h2>The broker will not connect</h2>
+<p>Check the host, port and protocol (TCP, TLS or WebSocket). TLS usually uses port 8883, plain MQTT 1883. For WebSocket, also set the path, for example /mqtt. If your broker has a self-signed certificate, turn on the untrusted certificate option for that connection. Make sure your phone can reach the broker: a local address works only on that network.</p>
+<h2>Widgets show no value</h2>
+<p>Check that the widget topic matches what your device publishes, including upper and lower case. If the value is inside JSON, set the JSON path of the widget. For a switch, button or slider, also turn on "Listen for Updates". Wildcard topics (+ and #) need PRO.</p>
+<h2>Connections stop when the app is closed</h2>
+<p>Turn on "Run in background" in Settings, and tap "Disable battery optimisation": in the system list that opens, choose Things Client and turn battery optimisation off. Some phones also stop background apps by themselves. On Samsung phones, remove Things Client from the list of sleeping apps in Device Care, Battery. On other brands, set battery use of the app to "Unrestricted".</p>
+<h2>I do not get notifications</h2>
+<p>Turn on Notifications in the app Settings and allow notifications for the app in Android. Then turn on the alert type you want (alarm, broker disconnect), and enable the alarm limits on the widget. The "Notifications" screen of Android settings also lets you choose sound and importance.</p>
+<h2>I cannot add another widget</h2>
+<p>The free version allows 10 widgets on each dashboard. Delete a widget you do not need, add another dashboard, or upgrade to PRO.</p>
+<h2>Some widgets disappeared or changed size</h2>
+<p>Without PRO, widgets that need PRO are hidden and the dashboard is arranged automatically. Nothing is deleted: your widgets, sizes and order return when PRO is active.</p>
+<h2>How do I cancel my subscription?</h2>
+<p>Open Google Play, tap your profile picture, Payments &amp; subscriptions, Subscriptions, choose Things Client and tap Cancel.</p>
+<h2>I bought PRO but it is not active</h2>
+<p>Open the PRO screen in the app and tap Restore purchases, with the same Google account that bought it. If it still does not work, write to us with the order number.</p>
+<h2>How do I move my setup to a new phone?</h2>
+<p>In Settings, open Backup, export a file, copy it to the new phone and import it there. Keep the file private: it contains your connection details.</p>
+<h2>How do I delete my data?</h2>
+<p>Everything is stored on your phone. Delete connections and dashboards in the app, clear the app's storage in Android settings or uninstall the app.</p>
+<footer>© SynapeON · <a href="mailto:support.synapeon@gmail.com">support.synapeon@gmail.com</a></footer>
+</main></body></html>
